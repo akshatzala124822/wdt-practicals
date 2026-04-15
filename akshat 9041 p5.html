@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Akshatic | Professional Musician</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #0f0f0f;
+            color: white;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #111;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            color: #00ffcc;
+        }
+
+        nav a {
+            color: white;
+            margin-left: 20px;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            color: #00ffcc;
+        }
+
+        .hero {
+            height: 90vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            text-align: center;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+                        url('https://images.unsplash.com/photo-1511379938547-c1f69419868d');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .hero h2 {
+            font-size: 3rem;
+        }
+
+        .hero p {
+            margin: 15px 0;
+            font-size: 1.2rem;
+        }
+
+        .btn {
+            padding: 10px 25px;
+            background: #00ffcc;
+            color: black;
+            border: none;
+            cursor: pointer;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 60px 50px;
+        }
+
+        .skills, .projects {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card {
+            background: #1a1a1a;
+            padding: 20px;
+            flex: 1 1 250px;
+            border-radius: 8px;
+        }
+
+        .card h3 {
+            color: #00ffcc;
+            margin-bottom: 10px;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            max-width: 400px;
+        }
+
+        input, textarea {
+            margin-bottom: 15px;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+        }
+
+        input[type="submit"] {
+            background: #00ffcc;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #111;
+        }
+
+        @media(max-width: 768px) {
+            header {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header style="text-align: center;">
+    <h1 align="center">Akshatic</h1>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Work</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Professional Musician & Guitarist</h2>
+    <p>Creating soulful music & electrifying live performances</p>
+    <a href="#contact" class="btn">Book Me</a>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+       <p>
+Music is not just my skill it is my identity. Every chord I play carries 
+emotion, every melody tells a story. From intense live performances to 
+soulful studio recordings, I strive to create music that resonates deeply 
+with listeners.
+
+The guitar is not just an instrument in my hands it is my voice, 
+my expression, and my passion turned into sound.
+</p>
+    </p>
+</section>
+
+<section id="skills">
+    <h2>My Skills</h2>
+    <div class="skills">
+        <div class="card">
+            <h3>Lead Guitar</h3>
+            <p>Advanced soloing, stage performance</p>
+        </div>
+        <div class="card">
+            <h3>Music Production</h3>
+            <p>Studio recording & mixing</p>
+        </div>
+        <div class="card">
+            <h3>Live Shows</h3>
+            <p>Concert & event performances</p>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>My Work</h2>
+    <div class="projects">
+        <div class="card">
+            <h3>Live Concert 2025</h3>
+            <p>Performed in front of 500+ audience.</p>
+        </div>
+        <div class="card">
+            <h3>Studio Album</h3>
+            <p>Recorded original instrumental tracks.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="5" placeholder="Your Message"></textarea>
+        <input type="submit" value="Send Message">
+    </form>
+
+</section>
+
+<footer>
+    <p>© 2026 Akshatic | Professional Musician</p>
+</footer>
+
+</body>
+</html>
